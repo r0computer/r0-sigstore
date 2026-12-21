@@ -1,0 +1,40 @@
+{
+  "name": "@r0computer/sigstore",
+  "version": "0.3.1",
+  "description": "Verifies Sigstore bundles in the browser: signing certificates, transparency log entries, signed timestamps and identity policies. Used by r0 to check build provenance.",
+  "main": "dist/index.js",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@r0computer/crypto": "0.3.0",
+    "@r0computer/tuf": "0.3.0"
+  },
+  "keywords": [
+    "sigstore",
+    "rekor",
+    "browser",
+    "typescript"
+  ],
+  "author": "r0 <dev@r0.computer>",
+  "homepage": "https://r0.computer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0computer/r0-sigstore.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
